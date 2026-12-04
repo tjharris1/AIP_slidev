@@ -1,0 +1,14 @@
+{
+  "name": "kstmumu-cpv-aip2026",
+  "private": true,
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^53.0.0",
+    "@slidev/theme-default": "latest",
+    "playwright-chromium": "^1.65.2"
+  }
+}
