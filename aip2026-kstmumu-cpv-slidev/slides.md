@@ -52,38 +52,31 @@ Penguin draws itself once on entry: b emits a W, becomes u/c/t, radiates a photo
 ---
 
 # Flavour anomalies in b → sll
-
-<div class="grid grid-cols-3 gap-8 mt-1 cards anom">
+ 
+<div class="grid grid-cols-3 gap-6 mt-1 cards anom">
 <div>
 
 ### Angular observables
-
-<img class="anom-fig" src="/anomalies/p5new.svg" alt="P5-prime versus q squared: LHCb, CMS, Belle and ATLAS measurements compared with the SM prediction" />
-
-Analyses of $B^0\to K^{*0}\mu^+\mu^-$ by LHCb and CMS over the past decade give results that are difficult to explain within the SM.
-
+ 
+<img class="anom-fig" src="/anomalies/p5new.svg" style="width: 100%; height: auto; max-height: 17rem; object-fit: contain;" alt="P5-prime versus q squared: LHCb, CMS, Belle and ATLAS measurements compared with the SM prediction" />
+<div class="small"><a href="https://journals.aps.org/prl/abstract/10.1103/24g9-yn9d">LHCb, PRL 137 (2026) 021802</a></div>
 </div>
 <div>
 
 ### Branching fractions
-
-<img class="anom-fig" src="/anomalies/bf.svg" alt="Differential branching fraction versus q squared: CDF, Belle and LHCb measurements compared with the SM prediction band" />
-
-$b\to s\mu^+\mu^-$ rates tend to sit below SM predictions at low $q^2$. Lepton-universality ratios such as $R_K$, by contrast, now agree with the SM.
-
+ 
+<img class="anom-fig" src="/anomalies/bf.svg" style="width: 100%; height: auto; max-height: 17rem; object-fit: contain;" alt="Differential branching fraction versus q squared: CDF, Belle and LHCb measurements compared with the SM prediction band" />
+<div class="small"><a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.107.014511">HPQCD, PRD 107 (2023) 014511</a></div>
 </div>
 <div>
 
 ### A shift in $\mathcal{C}_9$?
-
-<img class="anom-fig" src="/anomalies/c9.svg" alt="Measurements of NP in C9" />
-
-Global fits point to a negative shift in the vector coupling $\mathcal{C}_9$. But charm loops, hard to calculate, can produce a very similar effect.
-
+ 
+<img class="anom-fig" src="/anomalies/c9.svg" style="width: 100%; height: auto; max-height: 17rem; object-fit: contain;" alt="Measurements of NP in C9" />
+<div class="small"><a href="https://link.springer.com/article/10.1140/epjc/s10052-023-11824-0">Algueró et al., EPJC 83 (2023) 648</a></div>
 </div>
 </div>
-
-
+ 
 - The problem is QCD. Without reliable control of the hadronic effects, no firm conclusion on new physics is possible. By including these nonlocal effects in our modelling, we can isolate and draw out NP contributions.
 
 
