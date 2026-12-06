@@ -53,7 +53,7 @@ Penguin draws itself once on entry: b emits a W, becomes u/c/t, radiates a photo
 
 # Flavour anomalies in b → sll
  
-<div class="grid grid-cols-3 gap-6 mt-1 cards anom">
+<div class="grid grid-cols-[1.5fr_1.5fr_1fr] gap-4 mt-1 cards anom">
 <div>
 
 ### Angular observables
